@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="FlujosLibrerias" />
+        <module name="TrabajoXML" />
+        <module name="Academia" />
+        <module name="PeticionesAPP" />
+        <module name="Repaso" />
+        <module name="PruebaTrimestral" />
+        <module name="GestorConcesionario" />
+        <module name="Parsers" />
+        <module name="inicial-mv" />
+        <module name="LibreriasXML" />
+        <module name="ficheros_objeto" />
+        <module name="MongoConcesionario" />
+        <module name="GestionHotel" />
+        <module name="Bebidas" />
+        <module name="users" />
+        <module name="Dudas" />
+        <module name="lecturaJson" />
+        <module name="GestorLigas" />
+        <module name="documents-app" />
+        <module name="Ligas" />
+        <module name="Hotel" />
+        <module name="LecturaJSON (1)" />
+      </profile>
+      <profile name="Annotation profile for LigasAPI" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.36/lombok-1.18.36.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.36/lombok-1.18.36.jar" />
+        </processorPath>
+        <module name="LigasAPI" />
+      </profile>
+      <profile name="Annotation profile for demo" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar" />
+        </processorPath>
+        <module name="demo" />
+        <module name="tienda" />
+        <module name="my-app" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="CentroEscolarAPP" target="23" />
+      <module name="PedidosDAO" target="23" />
+      <module name="PedidosFX" target="23" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="LigasAPI" options="-parameters" />
+      <module name="demo" options="-parameters" />
+      <module name="documents-app" options="-parameters" />
+      <module name="my-app" options="-parameters" />
+      <module name="tienda" options="-parameters" />
+      <module name="users" options="-parameters" />
+    </option>
+  </component>
+</project>

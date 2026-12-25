@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="KubernetesApiProvider"><![CDATA[{}]]></component>
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/CURSO 2425/T1/inicial-mv/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2425/T1/lecturaJson/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2425/T1/ficheros_objeto/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2425/T2/Dudas/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2425/T2/Repaso/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2425/T2/Academia/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2425/T2/MongoConcesionario/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2425/T2/GestorConcesionario/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2425/T3/Hotel/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2425/T3/Ligas/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2425/T4/Parsers/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2425/T5/LigasAPI/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2425/T5/GestorLigas/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2425/Reto/users/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2526/T2/Bebidas/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2526/T2/FlujosLibrerias/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2526/JWT/documentsAPP/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2526/T10/my-app/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2526/T10/tienda/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2526/T3_4/PeticionesAPP/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2526/T6_7/GestionHotel/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2526/proyectos/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2526/PruebaTrimestral/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2627/T2/TrabajoXML/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2627/T2/LecturaJSON/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2627/T2/LibreriasXML/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2627/T5/PedidosFX/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2627/T3-T4/PedidosDAO/pom.xml" />
+        <option value="$PROJECT_DIR$/CURSO 2627/T3-T4/CentroEscolarAPP/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_24" default="true" project-jdk-name="24" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
