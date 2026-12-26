@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="PedidosFX" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="Academia" target="21" />
+      <module name="Bebidas" target="23" />
+      <module name="CentroEscolarAPP" target="23" />
+      <module name="demo" target="25" />
+      <module name="documents-app" target="17" />
+      <module name="Dudas" target="21" />
+      <module name="ficheros_objeto" target="21" />
+      <module name="FlujosLibrerias" target="23" />
+      <module name="GestionHotel" target="23" />
+      <module name="GestorConcesionario" target="21" />
+      <module name="GestorLigas" target="21" />
+      <module name="Hotel" target="21" />
+      <module name="inicial-mv" target="21" />
+      <module name="lecturaJson" target="21" />
+      <module name="LecturaJSON (1)" target="23" />
+      <module name="LibreriasXML" target="23" />
+      <module name="Ligas" target="21" />
+      <module name="LigasAPI" target="17" />
+      <module name="MongoConcesionario" target="21" />
+      <module name="my-app" target="25" />
+      <module name="Parsers" target="21" />
+      <module name="PedidosDAO" target="23" />
+      <module name="PeticionesAPP" target="23" />
+      <module name="PruebaTrimestral" target="23" />
+      <module name="Repaso" target="21" />
+      <module name="tienda" target="25" />
+      <module name="TrabajoXML" target="23" />
+      <module name="users" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+</project>
